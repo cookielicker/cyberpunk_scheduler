@@ -1,0 +1,172 @@
+{
+  "event": {
+    "id": 1,
+    "title": "周日官渡",
+    "group_name": "一团",
+    "event_date": "2026-06-28",
+    "start_time": "20:00",
+    "core_slots": 30,
+    "bench_slots": 10,
+    "status": "closed"
+  },
+  "roster": [
+    {
+      "nickname": "桑尼号麦麦阿",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "桑尼号东东阿",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "灰色毛衣",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "云深不知舒",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "抖包觅",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶逍遥子",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶空空空",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶王玉玊",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "楠和一知足常乐",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "浅笑安然",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶徐徐主公",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "男主角",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶月光",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶日富一日",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶一颗心",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "执笔断浮生",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "厚德载物",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶中基",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶富贵险中求",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "夏日气泡冰",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "龟仙人",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "马国成",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶花花",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶魔力卡卡",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "姐别怕丶我很温柔",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "小小臭",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "刘联德",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "潇洒公子哥",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "梦幻星",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "秦始皇的秦",
+      "slot_type": "core",
+      "actually_played": 1
+    }
+  ],
+  "stats": {
+    "total_registered": 30,
+    "core_count": 30,
+    "bench_count": 0,
+    "standby_count": 0,
+    "unassigned": 0,
+    "actually_played_count": 30
+  }
+}

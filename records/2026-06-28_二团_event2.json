@@ -1,0 +1,152 @@
+{
+  "event": {
+    "id": 2,
+    "title": "周日官渡",
+    "group_name": "二团",
+    "event_date": "2026-06-28",
+    "start_time": "20:00",
+    "core_slots": 30,
+    "bench_slots": 10,
+    "status": "closed"
+  },
+  "roster": [
+    {
+      "nickname": "三笠1",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "那就这样吧",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "桑尼号齐天泼猴",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶旅行青蛙",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "终念丶",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "老夫聊发少年狂",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎雄霸天",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶小小玉",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶江东",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "破镜之刃",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "仙隐的萌萌哒",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "番茄你个西红柿",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "温璨璨",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "那那子",
+      "slot_type": "core",
+      "actually_played": null
+    },
+    {
+      "nickname": "小肽子奶",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "终不似少年游",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "小海鸥",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "灭绝心经",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "慕慕思思",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "大刀削苹果",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "暖逗逗",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "天方夜谭",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "呆呆滴",
+      "slot_type": "core",
+      "actually_played": null
+    },
+    {
+      "nickname": "哇呀呀",
+      "slot_type": "core",
+      "actually_played": null
+    },
+    {
+      "nickname": "雾宝2",
+      "slot_type": "core",
+      "actually_played": 1
+    },
+    {
+      "nickname": "皎丶最帅小灰机",
+      "slot_type": "core",
+      "actually_played": 1
+    }
+  ],
+  "stats": {
+    "total_registered": 25,
+    "core_count": 25,
+    "bench_count": 0,
+    "standby_count": 0,
+    "unassigned": 0,
+    "actually_played_count": 22
+  }
+}
